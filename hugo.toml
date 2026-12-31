@@ -1,0 +1,16 @@
+baseURL = "https://ser-fil-foto.github.io/gcs_20_years_ago/"
+defaultContentLanguage = "ru"
+locale = "ru"
+title = "Газкардсервис, февраль 2007. 20 лет прошло."
+theme = "gallery"
+
+[params]
+  defaultTheme = "dark"
+  description = "GCS 2007, photo by fs."
+
+[markup.highlight]
+  noClasses = false
+
+[outputs]
+  home = ["HTML", "RSS"]
+  page = ["HTML"]
